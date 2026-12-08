@@ -1,6 +1,6 @@
 /* =====================================
    INTO THE DARK
-   Main Stylesheet
+   MAIN STYLESHEET
    ===================================== */
 
 
@@ -16,9 +16,13 @@ html {
 
 body {
     margin: 0;
+
     background-color: #070707;
+
     color: #eeeeee;
+
     font-family: Arial, Helvetica, sans-serif;
+
     line-height: 1.6;
 }
 
@@ -44,19 +48,25 @@ h3 {
 
 h1 {
     font-size: clamp(4rem, 10vw, 8rem);
+
     line-height: 0.85;
+
     letter-spacing: -5px;
+
     text-transform: uppercase;
 }
 
 h2 {
     font-size: clamp(2.2rem, 5vw, 4rem);
+
     line-height: 1;
+
     margin-bottom: 20px;
 }
 
 h3 {
     font-size: 1.5rem;
+
     margin-bottom: 12px;
 }
 
@@ -66,6 +76,7 @@ p {
 
 ::selection {
     background-color: #990000;
+
     color: #ffffff;
 }
 
@@ -73,20 +84,28 @@ p {
 /* ---------- NAVIGATION ---------- */
 
 .site-header {
-    position: sticky;
+    position: st*cky;
+
     top: 0;
-    z-index: 1000;
-    background-color: rgba(5, 5, 5, 0.96);
-    border-bottom: 1px solid #301010;
+
+    z-index: 10*0;
+
+    background-color: rgba(5, *, 5, 0.96);
+
+    border-bottom: 1p* solid #301010;
 }
 
 .navbar {
-    width: min(1200px, 92%);
-    margin: 0 auto;
+    w*dth: min(1200px, 92%);
+
+    margin* 0 auto;
+
     min-height: 72px;
 
-    display: flex;
+ *  display: flex;
+
     align-items: center;
+
     justify-content: space-between;
 
     gap: 30px;
@@ -94,23 +113,33 @@ p {
 
 .logo {
     color: #ffffff;
+
     text-decoration: none;
+
     font-weight: 800;
+
     letter-spacing: 3px;
+
     font-size: 0.95rem;
 }
 
 .nav-links {
     display: flex;
+
     align-items: center;
+
     gap: 30px;
 }
 
 .nav-links a {
     color: #999999;
+
     text-decoration: none;
+
     font-size: 0.9rem;
+
     font-weight: bold;
+
     transition: color 0.25s ease;
 }
 
@@ -124,19 +153,19 @@ p {
 
 .hero {
     min-height: 650px;
+*    display: flex;
 
-    display: flex;
-    align-items: center;
+    align-item*: center;
 
     background:
-        radial-gradient(
-            circle at 75% 40%,
-            rgba(120, 0, 0, 0.18),
-            transparent 32%
+       *radial-gradient(
+            circl* at 75% 40%,
+            rgba(120,*0, 0, 0.18),
+            transpare*t 32%
         ),
-        linear-gradient(
+        linear-gr*dient(
             120deg,
-            #050505 20%,
+       *    #050505 20%,
             #0d0606 65%,
             #160303 100%
         );
@@ -146,16 +175,22 @@ p {
 
 .hero-content {
     width: min(1200px, 92%);
+
     margin: 0 auto;
+
     padding: 100px 0;
 }
 
 .hero-label,
 .section-label {
     color: #a80000;
+
     font-size: 0.75rem;
+
     font-weight: bold;
+
     letter-spacing: 4px;
+
     text-transform: uppercase;
 }
 
@@ -165,18 +200,22 @@ p {
 
 .hero-description {
     max-width: 650px;
+
     font-size: 1.1rem;
+
     line-height: 1.8;
+
     margin-bottom: 30px;
 }
 
 
-/* ---------- BUTTONS ---------- */
+/* ---------- BUTTON ---------- */
 
 .button {
-    display: inline-block;
+    display: inline-b*ock;
 
     background-color: #8f0000;
+
     color: #ffffff;
 
     padding: 13px 24px;
@@ -184,12 +223,15 @@ p {
     text-decoration: none;
 
     font-size: 0.85rem;
+
     font-weight: bold;
 
     letter-spacing: 2px;
+
     text-transform: uppercase;
 
     border: 1px solid #a80000;
+
     border-radius: 3px;
 
     transition:
@@ -200,12 +242,10 @@ p {
 
 .button:hover {
     background-color: #c00000;
-    border-color: #e00000;
-    transform: translateY(-3px);
-}
 
-.secondary-button {
-    margin-top: 35px;
+    border-color: #e00000;
+
+    transform: translateY(-3px);
 }
 
 
@@ -213,12 +253,15 @@ p {
 
 .content-section {
     width: min(1200px, 92%);
+
     margin: 0 auto;
+
     padding: 100px 0;
 }
 
 .section-heading {
     max-width: 700px;
+
     margin-bottom: 50px;
 }
 
@@ -227,75 +270,143 @@ p {
 }
 
 
-/* ---------- FEATURED GAME CARDS ---------- */
+/* =====================================
+   FEATURED GAME CARDS
+   ===================================== */
 
 .card-grid {
     display: grid;
+
     grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
+
+    gap: 25px;
 }
 
 .game-card {
-    position: relative;
+    overflow: hidden;
 
-    min-height: 310px;
-
-    background:
-        linear-gradient(
-            145deg,
-            #141414,
-            #0b0b0b
-        );
+    background-color: #101010;
 
     border: 1px solid #242424;
+
     border-top: 3px solid #650000;
 
-    padding: 35px 30px;
+    border-radius: 4px;
 
     transition:
         transform 0.3s ease,
         border-color 0.3s ease,
-        background-color 0.3s ease;
+        box-shadow 0.3s ease;
 }
 
 .game-card:hover {
     transform: translateY(-7px);
-    border-color: #8d0000;
-    background-color: #151010;
+
+    border-color: #990000;
+
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.5);
 }
 
-.card-number {
-    position: absolute;
-    top: 20px;
-    right: 25px;
 
-    color: #333333;
+/* ---------- GAME IMAGES ---------- */
 
-    font-size: 2.8rem;
-    font-weight: bold;
+.game-image-link {
+    display:*block;
+
+    overflow: hidden;
+
+   *background-color: #000000;
+}
+
+.gam*-image {
+    display: block;
+
+    *idth: 100%;
+
+    height: 220px;
+
+ *  object-fit: cover;
+
+    filter:
+        brightness(0.72)
+        saturate(0.8);
+
+    transition:
+        transform 0.4s ease,
+        filter 0.4s ease;
+}
+
+.game-card:hover .game-image {
+    transform: scale(1.05);
+
+    filter:
+        brightness(0.95)
+        saturate(1);
+}
+
+
+/* ---------- GAME CARD CONTENT ---------- */
+
+.game-card-content {
+    paddin*: 28px;
 }
 
 .game-type {
-    color: #9e0000;
+    color:*#a80000;
 
     font-size: 0.7rem;
-    font-weight: bold;
 
-    letter-spacing: 2px;
+*   font-weight: bold;
 
-    margin-bottom: 55px;
+    letter-*pacing: 2px;
+
+    margin-bottom: 1*px;
 }
 
-.game-card h3 {
+.game-card*h3 {
     font-size: 1.8rem;
+
+    m*rgin-bottom: 12px;
 }
 
-.game-card p:last-child {
-    margin-bottom: 0;
+.game-card-c*ntent > p:last*of-type {
+    min-height: 90px;
 }
 
 
-/* ---------- TEXT LINKS ---------- */
+/* ---------- STEAM LINKS ---------- */
+
+.steam-link {
+    display: inli*e-block;
+
+    margin-top: 10px;
+
+ *  color: #c40000;
+
+*   text-decoration: none;
+
+    fon*-size: 0.82rem;
+
+    font-weight: *old;
+
+    letter-spacing: 1px;
+
+  * text-transform: uppercase;
+
+    t*ansition:
+        color 0.25s ease*
+        transform 0.25s ease;
+}
+
+*steam-link:hover {
+    color: #ff2929;
+
+    transform: translateX(4px);
+}
+
+
+/* ---------- VIEW ALL LINK ---------- */
 
 .text-link {
     display: inline-block;
@@ -305,28 +416,40 @@ p {
     color: #b90000;
 
     text-decoration: none;
+
     font-weight: bold;
 
-    transition: color 0.25s ease;
+    transition:
+        color 0.25s ease,
+        transform 0.25s ease;
 }
 
 .text-link:hover {
     color: #ef0000;
+
+    transform: translateX(4px);
 }
 
 
-/* ---------- HORROR TYPE SECTION ---------- */
+/* =====================================
+   HORROR TYPES
+   ===================================== */
 
 .dark-section {
     width: 100%;
+
     max-width: none;
 
-    padding-left: max(4%, calc((100% - 1200px) / 2));
-    padding-right: max(4%, calc((100% - 1200px) / 2));
+    padding-left:
+        max(4%, calc((100% - 1200px) / 2));
+
+    padding-right:
+        max(4%, calc((100% - 1200px) / 2));
 
     background-color: #0b0b0b;
 
     border-top: 1px solid #1c1c1c;
+
     border-bottom: 1px solid #1c1c1c;
 }
 
@@ -336,22 +459,30 @@ p {
 
 .type-grid {
     display: grid;
+
     grid-template-columns: repeat(2, 1fr);
+
     gap: 15px;
 }
 
 .type-card {
     background-color: #101010;
+
     border: 1px solid #242424;
+
     padding: 30px;
 
     transition:
+        transform 0.3s ease,
         border-color 0.3s ease,
         background-color 0.3s ease;
 }
 
 .type-card:hover {
+    transform: translateY(-4px);
+
     border-color: #650000;
+
     background-color: #130d0d;
 }
 
@@ -361,6 +492,7 @@ p {
     color: #770000;
 
     font-size: 0.8rem;
+
     font-weight: bold;
 
     margin-bottom: 35px;
@@ -370,8 +502,14 @@ p {
     margin-bottom: 0;
 }
 
+.secondary-button {
+    margin-top: 35px;
+}
 
-/* ---------- FINAL CALL TO ACTION ---------- */
+
+/* =====================================
+   FINAL CALL TO ACTION
+   ===================================== */
 
 .final-section {
     text-align: center;
@@ -392,6 +530,7 @@ p {
 
 .final-section > p:not(.section-label) {
     max-width: 550px;
+
     margin: 0 auto 25px;
 }
 
@@ -427,12 +566,15 @@ footer p {
 }
 
 
-/* ---------- MOBILE / TABLET ---------- */
+/* =====================================
+   TABLET
+   ===================================== */
 
 @media (max-width: 850px) {
 
     .navbar {
         flex-direction: column;
+
         justify-content: center;
 
         padding: 18px 0;
@@ -440,7 +582,9 @@ footer p {
 
     .nav-links {
         flex-wrap: wrap;
+
         justify-content: center;
+
         gap: 15px 22px;
     }
 
@@ -460,8 +604,8 @@ footer p {
         grid-template-columns: 1fr;
     }
 
-    .game-card {
-        min-height: auto;
+    .game-card-content > p:last-of-type {
+        min-height: 0;
     }
 
     .type-grid {
@@ -471,7 +615,9 @@ footer p {
 }
 
 
-/* ---------- SMALL PHONES ---------- */
+/* =====================================
+   PHONE
+   ===================================== */
 
 @media (max-width: 500px) {
 
@@ -497,12 +643,17 @@ footer p {
 
     .content-section {
         padding-top: 70px;
+
         padding-bottom: 70px;
     }
 
-    .game-card,
+    .game-image {
+        height: 190px;
+    }
+
+    .game-card-content,
     .type-card {
-        padding: 25px 20px;
+        padding: 22px;
     }
 
     .final-section {
