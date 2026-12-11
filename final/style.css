@@ -855,3 +855,278 @@ footer p {
     }
 
 }
+/* =====================================
+   EXPLORE GAMES PAGE
+   ===================================== */
+
+
+/* ---------- EXPLORE HERO ---------- */
+
+.explore-hero {
+    min-height: 520px;
+
+    display: flex;
+    align-items: center;
+
+    background:
+        radial-gradient(
+            circle at 80% 40%,
+            rgba(120, 0, 0, 0.15),
+            transparent 30%
+        ),
+        linear-gradient(
+            120deg,
+            #050505,
+            #100606
+        );
+
+    border-bottom: 1px solid #301010;
+}
+
+.explore-hero-content {
+    width: min(1200px, 92%);
+
+    margin: 0 auto;
+
+    padding: 90px 0;
+}
+
+.explore-hero h1 {
+    margin: 15px 0 30px;
+}
+
+.explore-intro {
+    max-width: 650px;
+
+    font-size: 1.15rem;
+
+    line-height: 1.8;
+}
+
+
+/* ---------- GAME FINDER ---------- */
+
+.game-finder {
+    width: min(1200px, 92%);
+
+    margin: 0 auto;
+
+    padding: 100px 0;
+}
+
+.finder-heading {
+    max-width: 700px;
+
+    margin-bottom: 35px;
+}
+
+
+/* ---------- FILTER BUTTONS ---------- */
+
+.filter-buttons {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-bottom: 25px;
+}
+
+.filter-button {
+    background-color: #101010;
+
+    color: #aaaaaa;
+
+    border: 1px solid #303030;
+
+    padding: 12px 20px;
+
+    cursor: pointer;
+
+    font-size: 0.8rem;
+
+    font-weight: bold;
+
+    letter-spacing: 1px;
+
+    text-transform: uppercase;
+
+    transition:
+        background-color 0.25s ease,
+        color 0.25s ease,
+        border-color 0.25s ease,
+        transform 0.25s ease;
+}
+
+.filter-button:hover {
+    color: #ffffff;
+
+    border-color: #720000;
+
+    transform: translateY(-2px);
+}
+
+.active-filter {
+    background-color: #860000;
+
+    color: #ffffff;
+
+    border-color: #b00000;
+}
+
+.filter-result {
+    color: #666666;
+
+    font-size: 0.85rem;
+
+    margin-bottom: 35px;
+}
+
+
+/* ---------- EXPLORE GRID ---------- */
+
+.explore-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+
+/* ---------- EXPLORE CARD ---------- */
+
+.explore-card {
+    overflow: hidden;
+
+    background-color: #101010;
+
+    border: 1px solid #242424;
+
+    border-top: 3px solid #650000;
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        opacity 0.3s ease;
+}
+
+.explore-card:hover {
+    transform: translateY(-6px);
+
+    border-color: #900000;
+}
+
+
+/* ---------- FILTERED / HIDDEN GAME ---------- */
+
+.hidden-game {
+    display: none;
+}
+
+
+/* ---------- GAME IMAGE ---------- */
+
+.explore-image-link {
+    display: block;
+
+    overflow: hidden;
+
+    background-color: #000000;
+}
+
+.explore-image {
+    display: block;
+
+    width: 100%;
+
+    height: 210px;
+
+    object-fit: cover;
+
+    filter:
+        brightness(0.72)
+        saturate(0.8);
+
+    transition:
+        transform 0.4s ease,
+        filter 0.4s ease;
+}
+
+.explore-card:hover .explore-image {
+    transform: scale(1.05);
+
+    filter:
+        brightness(0.95)
+        saturate(1);
+}
+
+
+/* ---------- CARD CONTENT ---------- */
+
+.explore-card-content {
+    padding: 25px;
+}
+
+.explore-card-content h3 {
+    font-size: 1.6rem;
+
+    margin-bottom: 12px;
+}
+
+.explore-card-content > p:last-of-type {
+    min-height: 105px;
+}
+
+
+/* =====================================
+   EXPLORE RESPONSIVE
+   ===================================== */
+
+@media (max-width: 950px) {
+
+    .explore-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .explore-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .filter-buttons {
+        flex-direction: column;
+    }
+
+    .filter-button {
+        width: 100%;
+    }
+
+    .explore-card-content > p:last-of-type {
+        min-height: 0;
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    .explore-hero {
+        min-height: 430px;
+    }
+
+    .explore-hero-content {
+        padding: 70px 0;
+    }
+
+    .game-finder {
+        padding-top: 70px;
+        padding-bottom: 70px;
+    }
+
+}
