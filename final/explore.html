@@ -1,49 +1,554 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Into the Dark | Explore Games</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <header>
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="explore.html">Explore Games</a>
-            <a href="horror-types.html">Horror Types</a>
-            <a href="about.html">About</a>
+    <!-- Navigation -->
+    <header class="site-header">
+
+        <nav class="navbar">
+
+            <a class="logo" href="index.html">
+                INTO THE DARK
+            </a>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a class="active" href="explore.html">Explore Games</a>
+                <a href="horror-types.html">Horror Types</a>
+                <a href="about.html">About</a>
+            </div>
+
         </nav>
+
     </header>
+
 
     <main>
 
-        <section>
-            <h1>Explore Horror Games</h1>
-            <p>
-                Enter the darkness and discover horror games built around
-                different kinds of fear.
+        <!-- Explore Hero -->
+        <section class="explore-hero">
+
+            <div class="explore-hero-content">
+
+                <p class="section-label">
+                    FIND YOUR FEAR
+                </p>
+
+                <h1>
+                    Explore<br>
+                    Games
+                </h1>
+
+                <p class="explore-intro">
+                    Not sure what to play? Choose the kind of horror
+                    experience you're looking for and find a game
+                    that matches your preference.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Game Finder -->
+        <section class="game-finder">
+
+            <div class="finder-heading">
+
+                <p class="section-label">
+                    GAME FINDER
+                </p>
+
+                <h2>What Are You Looking For?</h2>
+
+                <p>
+                    Choose a horror type to filter the archive.
+                </p>
+
+            </div>
+
+
+            <!-- Filter Buttons -->
+            <div class="filter-buttons">
+
+                <button
+                    class="filter-button active-filter"
+                    data-filter="all">
+
+                    All Games
+
+                </button>
+
+                <button
+                    class="filter-button"
+                    data-filter="psychological">
+
+                    Psychological
+
+                </button>
+
+                <button
+                    class="filter-button"
+                    data-filter="survival">
+
+                    Survival
+
+                </button>
+
+                <button
+                    class="filter-button"
+                    data-filter="coop">
+
+                    Co-op
+
+                </button>
+
+                <button
+                    class="filter-button"
+                    data-filter="story">
+
+                    Story-Focused
+
+                </button>
+
+            </div>
+
+
+            <!-- Results Text -->
+            <p id="filter-result" class="filter-result">
+                Showing all games
             </p>
+
+
+            <!-- Game Grid -->
+            <div class="explore-grid">
+
+
+                <!-- OUTLAST -->
+                <article
+                    class="explore-card"
+                    data-category="survival">
+
+                    <a
+                        class="explore-image-link"
+                        href="https://store.steampowered.com/app/238320/Outlast/"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        <img
+                            src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/238320/capsule_616x353.jpg"
+                            alt="Outlast game artwork"
+                            class="explore-image">
+
+                    </a>
+
+                    <div class="explore-card-content">
+
+                        <p class="game-type">
+                            SURVIVAL HORROR
+                        </p>
+
+                        <h3>Outlast</h3>
+
+                        <p>
+                            Explore a terrifying asylum where running
+                            and hiding are your best chances of survival.
+                        </p>
+
+                        <a
+                            class="steam-link"
+                            href="https://store.steampowered.com/app/238320/Outlast/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                            View on Steam →
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- VISAGE -->
+                <article
+                    class="explore-card"
+                    data-category="psychological">
+
+                    <a
+                        class="explore-image-link"
+                        href="https://store.steampowered.com/app/594330/Visage/"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        <img
+                            src="https://cdn.cloudflare.steamstatic.com/steam/apps/594330/capsule_616x353.jpg"
+                            alt="Visage game artwork"
+                            class="explore-image">
+
+                    </a>
+
+                    <div class="explore-card-content">
+
+                        <p class="game-type">
+                            PSYCHOLOGICAL HORROR
+                        </p>
+
+                        <h3>Visage</h3>
+
+                        <p>
+                            Explore an ever-changing house in a
+                            slow and atmospheric psychological
+                            horror experience.
+                        </p>
+
+                        <a
+                            class="steam-link"
+                            href="https://store.steampowered.com/app/594330/Visage/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                            View on Steam →
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PHASMOPHOBIA -->
+                <article
+                    class="explore-card"
+                    data-category="coop psychological">
+
+                    <a
+                        class="explore-image-link"
+                        href="https://store.steampowered.com/app/739630/Phasmophobia/"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        <img
+                            src="https://cdn.cloudflare.steamstatic.com/steam/apps/739630/capsule_616x353.jpg"
+                            alt="Phasmophobia game artwork"
+                            class="explore-image">
+
+                    </a>
+
+                    <div class="explore-card-content">
+
+                        <p class="game-type">
+                            CO-OP / PSYCHOLOGICAL
+                        </p>
+
+                        <h3>Phasmophobia</h3>
+
+                        <p>
+                            Investigate paranormal activity with your
+                            team while gathering evidence.
+                        </p>
+
+                        <a
+                            class="steam-link"
+                            href="https://store.steampowered.com/app/739630/Phasmophobia/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                            View on Steam →
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- SOMA -->
+                <article
+                    class="explore-card"
+                    data-category="psychological story">
+
+                    <a
+                        class="explore-image-link"
+                        href="https://store.steampowered.com/app/282140/SOMA/"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        <img
+                            src="https://cdn.cloudflare.steamstatic.com/steam/apps/282140/capsule_616x353.jpg"
+                            alt="SOMA game artwork"
+                            class="explore-image">
+
+                    </a>
+
+                    <div class="explore-card-content">
+
+                        <p class="game-type">
+                            PSYCHOLOGICAL / STORY
+                        </p>
+
+                        <h3>SOMA</h3>
+
+                        <p>
+                            Explore a disturbing underwater world
+                            while uncovering a story about identity,
+                            consciousness, and survival.
+                        </p>
+
+                        <a
+                            class="steam-link"
+                            href="https://store.steampowered.com/app/282140/SOMA/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                            View on Steam →
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- RESIDENT EVIL 7 -->
+                <article
+                    class="explore-card"
+                    data-category="survival story">
+
+                    <a
+                        class="explore-image-link"
+                        href="https://store.steampowered.com/app/418370/Resident_Evil_7_biohazard/"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        <img
+                            src="https://cdn.cloudflare.steamstatic.com/steam/apps/418370/capsule_616x353.jpg"
+                            alt="Resident Evil 7 game artwork"
+                            class="explore-image">
+
+                    </a>
+
+                    <div class="explore-card-content">
+
+                        <p class="game-type">
+                            SURVIVAL HORROR
+                        </p>
+
+                        <h3>Resident Evil 7</h3>
+
+                        <p>
+                            Explore an isolated property while
+                            searching for answers and trying to survive
+                            the horrors waiting inside.
+                        </p>
+
+                        <a
+                            class="steam-link"
+                            href="https://store.steampowered.com/app/418370/Resident_Evil_7_biohazard/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                            View on Steam →
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- AMNESIA -->
+                <article
+                    class="explore-card"
+                    data-category="psychological survival">
+
+                    <a
+                        class="explore-image-link"
+                        href="https://store.steampowered.com/app/57300/Amnesia_The_Dark_Descent/"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        <img
+                            src="https://cdn.cloudflare.steamstatic.com/steam/apps/57300/capsule_616x353.jpg"
+                            alt="Amnesia The Dark Descent game artwork"
+                            class="explore-image">
+
+                    </a>
+
+                    <div class="explore-card-content">
+
+                        <p class="game-type">
+                            PSYCHOLOGICAL / SURVIVAL
+                        </p>
+
+                        <h3>Amnesia: The Dark Descent</h3>
+
+                        <p>
+                            Explore dark environments, solve puzzles,
+                            and avoid terrifying threats while uncovering
+                            what happened.
+                        </p>
+
+                        <a
+                            class="steam-link"
+                            href="https://store.steampowered.com/app/57300/Amnesia_The_Dark_Descent/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                            View on Steam →
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
         </section>
 
 
-        <!-- Category Filter -->
-        <section>
-            <h2>Choose Your Fear</h2>
+        <!-- Bottom CTA -->
+        <section class="final-section">
 
-            <button type="button">All Games</button>
-            <button type="button">Psychological</button>
-            <button type="button">Survival</button>
-            <button type="button">Co-op</button>
-            <button type="button">Story-Focused</button>
+            <p class="section-label">
+                STILL NOT SURE?
+            </p>
+
+            <h2>Learn About the Fear.</h2>
+
+            <p>
+                Learn what makes each type of horror different
+                before choosing your next game.
+            </p>
+
+            <a class="button" href="horror-types.html">
+                Explore Horror Types
+            </a>
+
         </section>
 
+    </main>
 
-        <!-- Game Gallery -->
-        <section>
-            <h2>Games</h2>
 
-            <article>
-      
+    <!-- Footer -->
+    <footer>
+
+        <p class="footer-logo">
+            INTO THE DARK
+        </p>
+
+        <p>
+            A horror game archive created by Joey Laverdure.
+        </p>
+
+        <p>
+            &copy; 2026 Into the Dark
+        </p>
+
+    </footer>
+
+
+    <!-- FILTER JAVASCRIPT -->
+    <script>
+
+        const filterButtons =
+            document.querySelectorAll(".filter-button");
+
+        const gameCards =
+            document.querySelectorAll(".explore-card");
+
+        const resultText =
+            document.getElementById("filter-result");
+
+
+        filterButtons.forEach(function(button) {
+
+            button.addEventListener("click", function() {
+
+                const selectedFilter =
+                    button.getAttribute("data-filter");
+
+
+                /* Change active button */
+
+                filterButtons.forEach(function(btn) {
+
+                    btn.classList.remove("active-filter");
+
+                });
+
+                button.classList.add("active-filter");
+
+
+                /* Filter game cards */
+
+                gameCards.forEach(function(card) {
+
+                    const categories =
+                        card.getAttribute("data-category");
+
+                    if (
+                        selectedFilter === "all" ||
+                        categories.includes(selectedFilter)
+                    ) {
+
+                        card.classList.remove("hidden-game");
+
+                    }
+
+                    else {
+
+                        card.classList.add("hidden-game");
+
+                    }
+
+                });
+
+
+                /* Update result message */
+
+                if (selectedFilter === "all") {
+
+                    resultText.textContent =
+                        "Showing all games";
+
+                }
+
+                else if (selectedFilter === "coop") {
+
+                    resultText.textContent =
+                        "Showing Co-op Horror games";
+
+                }
+
+                else {
+
+                    resultText.textContent =
+                        "Showing " +
+                        selectedFilter.charAt(0).toUpperCase() +
+                        selectedFilter.slice(1) +
+                        " Horror games";
+
+                }
+
+            });
+
+        });
+
+    </script>
+
+</body>
+
+</html>
