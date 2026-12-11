@@ -4,7 +4,9 @@
    ===================================== */
 
 
-/* ---------- RESET ---------- */
+/* =====================================
+   RESET
+   ===================================== */
 
 * {
     box-sizing: border-box;
@@ -16,13 +18,9 @@ html {
 
 body {
     margin: 0;
-
-    background-color: #070707;
-
+    background-color: #07090a;
     color: #eeeeee;
-
     font-family: Arial, Helvetica, sans-serif;
-
     line-height: 1.6;
 }
 
@@ -31,7 +29,9 @@ img {
 }
 
 
-/* ---------- TYPOGRAPHY ---------- */
+/* =====================================
+   TYPOGRAPHY
+   ===================================== */
 
 h1,
 h2,
@@ -48,25 +48,19 @@ h3 {
 
 h1 {
     font-size: clamp(4rem, 10vw, 8rem);
-
     line-height: 0.85;
-
     letter-spacing: -5px;
-
     text-transform: uppercase;
 }
 
 h2 {
     font-size: clamp(2.2rem, 5vw, 4rem);
-
     line-height: 1;
-
     margin-bottom: 20px;
 }
 
 h3 {
     font-size: 1.5rem;
-
     margin-bottom: 12px;
 }
 
@@ -76,36 +70,30 @@ p {
 
 ::selection {
     background-color: #990000;
-
     color: #ffffff;
 }
 
 
-/* ---------- NAVIGATION ---------- */
+/* =====================================
+   NAVIGATION
+   ===================================== */
 
 .site-header {
-    position: st*cky;
-
+    position: sticky;
     top: 0;
-
-    z-index: 10*0;
-
-    background-color: rgba(5, *, 5, 0.96);
-
-    border-bottom: 1p* solid #301010;
+    z-index: 1000;
+    background-color: rgba(5, 7, 8, 0.96);
+    border-bottom: 1px solid #252b2e;
+    backdrop-filter: blur(8px);
 }
 
 .navbar {
-    w*dth: min(1200px, 92%);
-
-    margin* 0 auto;
-
+    width: min(1200px, 92%);
+    margin: 0 auto;
     min-height: 72px;
 
- *  display: flex;
-
+    display: flex;
     align-items: center;
-
     justify-content: space-between;
 
     gap: 30px;
@@ -113,109 +101,106 @@ p {
 
 .logo {
     color: #ffffff;
-
     text-decoration: none;
-
     font-weight: 800;
-
     letter-spacing: 3px;
-
     font-size: 0.95rem;
 }
 
 .nav-links {
     display: flex;
-
     align-items: center;
-
     gap: 30px;
 }
 
 .nav-links a {
-    color: #999999;
-
+    color: #999fa2;
     text-decoration: none;
-
     font-size: 0.9rem;
-
     font-weight: bold;
 
-    transition: color 0.25s ease;
+    transition:
+        color 0.25s ease,
+        transform 0.25s ease;
 }
 
 .nav-links a:hover,
 .nav-links .active {
-    color: #c40000;
+    color: #d32929;
 }
 
 
-/* ---------- HERO ---------- */
+/* =====================================
+   SHARED LABELS
+   ===================================== */
+
+.hero-label,
+.section-label {
+    color: #c52b2b;
+    font-size: 0.75rem;
+    font-weight: bold;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+
+/* =====================================
+   HOME HERO
+   Animated Foggy Forest
+   ===================================== */
 
 .hero {
     min-height: 650px;
-*    display: flex;
 
-    align-item*: center;
+    display: flex;
+    align-items: center;
 
     background:
-       *radial-gradient(
-            circl* at 75% 40%,
-            rgba(120,*0, 0, 0.18),
-            transpare*t 32%
+        linear-gradient(
+            to right,
+            rgba(3, 7, 9, 0.97) 0%,
+            rgba(4, 10, 12, 0.82) 48%,
+            rgba(4, 10, 12, 0.48) 100%
         ),
-        linear-gr*dient(
-            120deg,
-       *    #050505 20%,
-            #0d0606 65%,
-            #160303 100%
-        );
+        url("https://mir-s3-cdn-cf.behance.net/project_modules/max_632/017c8920157117.562ec5796a8a6.gif");
 
-    border-bottom: 1px solid #370b0b;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border-bottom: 1px solid #283135;
 }
 
 .hero-content {
     width: min(1200px, 92%);
-
     margin: 0 auto;
-
     padding: 100px 0;
-}
-
-.hero-label,
-.section-label {
-    color: #a80000;
-
-    font-size: 0.75rem;
-
-    font-weight: bold;
-
-    letter-spacing: 4px;
-
-    text-transform: uppercase;
 }
 
 .hero h1 {
     margin: 15px 0 30px;
+
+    text-shadow:
+        0 3px 15px rgba(0, 0, 0, 0.8);
 }
 
 .hero-description {
     max-width: 650px;
-
     font-size: 1.1rem;
-
     line-height: 1.8;
-
     margin-bottom: 30px;
+    color: #c0c5c7;
 }
 
 
-/* ---------- BUTTON ---------- */
+/* =====================================
+   BUTTONS
+   ===================================== */
 
 .button {
-    display: inline-b*ock;
+    display: inline-block;
 
-    background-color: #8f0000;
-
+    background-color: #8f1515;
     color: #ffffff;
 
     padding: 13px 24px;
@@ -223,45 +208,48 @@ p {
     text-decoration: none;
 
     font-size: 0.85rem;
-
     font-weight: bold;
 
     letter-spacing: 2px;
-
     text-transform: uppercase;
 
-    border: 1px solid #a80000;
-
+    border: 1px solid #be2e2e;
     border-radius: 3px;
 
     transition:
         background-color 0.25s ease,
         border-color 0.25s ease,
-        transform 0.25s ease;
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
 }
 
 .button:hover {
-    background-color: #c00000;
-
-    border-color: #e00000;
+    background-color: #c12626;
+    border-color: #e14a4a;
 
     transform: translateY(-3px);
+
+    box-shadow:
+        0 8px 25px rgba(130, 0, 0, 0.3);
+}
+
+.secondary-button {
+    margin-top: 35px;
 }
 
 
-/* ---------- MAIN SECTIONS ---------- */
+/* =====================================
+   HOME CONTENT
+   ===================================== */
 
 .content-section {
     width: min(1200px, 92%);
-
     margin: 0 auto;
-
     padding: 100px 0;
 }
 
 .section-heading {
     max-width: 700px;
-
     margin-bottom: 50px;
 }
 
@@ -276,21 +264,22 @@ p {
 
 .card-grid {
     display: grid;
-
     grid-template-columns: repeat(3, 1fr);
-
     gap: 25px;
 }
 
 .game-card {
     overflow: hidden;
 
-    background-color: #101010;
+    background:
+        linear-gradient(
+            145deg,
+            #121719,
+            #0b0e0f
+        );
 
-    border: 1px solid #242424;
-
-    border-top: 3px solid #650000;
-
+    border: 1px solid #283034;
+    border-top: 3px solid #772020;
     border-radius: 4px;
 
     transition:
@@ -301,36 +290,32 @@ p {
 
 .game-card:hover {
     transform: translateY(-7px);
-
-    border-color: #990000;
+    border-color: #a63030;
 
     box-shadow:
-        0 15px 35px rgba(0, 0, 0, 0.5);
+        0 15px 35px rgba(0, 0, 0, 0.55);
 }
 
 
 /* ---------- GAME IMAGES ---------- */
 
 .game-image-link {
-    display:*block;
-
+    display: block;
     overflow: hidden;
-
-   *background-color: #000000;
+    background-color: #000000;
 }
 
-.gam*-image {
+.game-image {
     display: block;
 
-    *idth: 100%;
-
+    width: 100%;
     height: 220px;
 
- *  object-fit: cover;
+    object-fit: cover;
 
     filter:
         brightness(0.72)
-        saturate(0.8);
+        saturate(0.75);
 
     transition:
         transform 0.4s ease,
@@ -349,28 +334,26 @@ p {
 /* ---------- GAME CARD CONTENT ---------- */
 
 .game-card-content {
-    paddin*: 28px;
+    padding: 28px;
 }
 
 .game-type {
-    color:*#a80000;
+    color: #c02b2b;
 
     font-size: 0.7rem;
+    font-weight: bold;
 
-*   font-weight: bold;
+    letter-spacing: 2px;
 
-    letter-*pacing: 2px;
-
-    margin-bottom: 1*px;
+    margin-bottom: 10px;
 }
 
-.game-card*h3 {
+.game-card h3 {
     font-size: 1.8rem;
-
-    m*rgin-bottom: 12px;
+    margin-bottom: 12px;
 }
 
-.game-card-c*ntent > p:last*of-type {
+.game-card-content > p:last-of-type {
     min-height: 90px;
 }
 
@@ -378,45 +361,41 @@ p {
 /* ---------- STEAM LINKS ---------- */
 
 .steam-link {
-    display: inli*e-block;
+    display: inline-block;
 
     margin-top: 10px;
 
- *  color: #c40000;
+    color: #d63b3b;
 
-*   text-decoration: none;
+    text-decoration: none;
 
-    fon*-size: 0.82rem;
-
-    font-weight: *old;
+    font-size: 0.82rem;
+    font-weight: bold;
 
     letter-spacing: 1px;
+    text-transform: uppercase;
 
-  * text-transform: uppercase;
-
-    t*ansition:
-        color 0.25s ease*
+    transition:
+        color 0.25s ease,
         transform 0.25s ease;
 }
 
-*steam-link:hover {
-    color: #ff2929;
-
+.steam-link:hover {
+    color: #ff6565;
     transform: translateX(4px);
 }
 
 
-/* ---------- VIEW ALL LINK ---------- */
+/* ---------- TEXT LINKS ---------- */
 
 .text-link {
     display: inline-block;
 
     margin-top: 35px;
 
-    color: #b90000;
+    color: #ce3535;
 
     text-decoration: none;
-
     font-weight: bold;
 
     transition:
@@ -425,19 +404,17 @@ p {
 }
 
 .text-link:hover {
-    color: #ef0000;
-
+    color: #ff6262;
     transform: translateX(4px);
 }
 
 
 /* =====================================
-   HORROR TYPES
+   HOME HORROR TYPE CARDS
    ===================================== */
 
 .dark-section {
     width: 100%;
-
     max-width: none;
 
     padding-left:
@@ -446,11 +423,15 @@ p {
     padding-right:
         max(4%, calc((100% - 1200px) / 2));
 
-    background-color: #0b0b0b;
+    background:
+        linear-gradient(
+            135deg,
+            #0b1012,
+            #0e1112
+        );
 
-    border-top: 1px solid #1c1c1c;
-
-    border-bottom: 1px solid #1c1c1c;
+    border-top: 1px solid #222b2e;
+    border-bottom: 1px solid #222b2e;
 }
 
 .dark-section .section-heading {
@@ -459,16 +440,14 @@ p {
 
 .type-grid {
     display: grid;
-
     grid-template-columns: repeat(2, 1fr);
-
     gap: 15px;
 }
 
 .type-card {
-    background-color: #101010;
+    background-color: rgba(17, 23, 25, 0.95);
 
-    border: 1px solid #242424;
+    border: 1px solid #293236;
 
     padding: 30px;
 
@@ -481,18 +460,17 @@ p {
 .type-card:hover {
     transform: translateY(-4px);
 
-    border-color: #650000;
+    border-color: #823030;
 
-    background-color: #130d0d;
+    background-color: #171d1f;
 }
 
 .type-card span {
     display: block;
 
-    color: #770000;
+    color: #8f2929;
 
     font-size: 0.8rem;
-
     font-weight: bold;
 
     margin-bottom: 35px;
@@ -500,10 +478,6 @@ p {
 
 .type-card p {
     margin-bottom: 0;
-}
-
-.secondary-button {
-    margin-top: 35px;
 }
 
 
@@ -519,9 +493,10 @@ p {
     background:
         radial-gradient(
             circle,
-            rgba(100, 0, 0, 0.16),
+            rgba(57, 87, 92, 0.16),
             transparent 50%
-        );
+        ),
+        #07090a;
 }
 
 .final-section h2 {
@@ -530,17 +505,18 @@ p {
 
 .final-section > p:not(.section-label) {
     max-width: 550px;
-
     margin: 0 auto 25px;
 }
 
 
-/* ---------- FOOTER ---------- */
+/* =====================================
+   FOOTER
+   ===================================== */
 
 footer {
-    background-color: #030303;
+    background-color: #030505;
 
-    border-top: 1px solid #250707;
+    border-top: 1px solid #242a2d;
 
     text-align: center;
 
@@ -548,18 +524,15 @@ footer {
 }
 
 footer p {
-    color: #626262;
-
+    color: #6b7477;
     font-size: 0.8rem;
-
     margin: 7px 0;
 }
 
 .footer-logo {
-    color: #9c0000;
+    color: #b32b2b;
 
     font-size: 0.8rem;
-
     font-weight: bold;
 
     letter-spacing: 4px;
@@ -567,24 +540,494 @@ footer p {
 
 
 /* =====================================
-   TABLET
+   ABOUT PAGE
+   Animated Smoke
    ===================================== */
+
+.about-hero {
+    min-height: 520px;
+
+    display: flex;
+    align-items: center;
+
+    background:
+        linear-gradient(
+            to right,
+            rgba(4, 6, 8, 0.97) 0%,
+            rgba(7, 10, 12, 0.8) 50%,
+            rgba(7, 10, 12, 0.5) 100%
+        ),
+        url("https://gifdb.com/images/high/dark-smoke-clouds-k37imbsyicdqcg9d.gif");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border-bottom: 1px solid #293238;
+}
+
+.about-hero-content {
+    width: min(1200px, 92%);
+    margin: 0 auto;
+    padding: 90px 0;
+}
+
+.about-hero h1 {
+    margin: 15px 0 30px;
+
+    text-shadow:
+        0 3px 15px rgba(0, 0, 0, 0.8);
+}
+
+.about-intro {
+    max-width: 650px;
+
+    font-size: 1.15rem;
+    line-height: 1.8;
+
+    color: #bcc2c5;
+}
+
+
+/* ---------- ABOUT CONTENT ---------- */
+
+.about-section {
+    padding: 100px 0;
+}
+
+.about-grid {
+    width: min(1200px, 92%);
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap: 80px;
+}
+
+.about-heading h2 {
+    margin-bottom: 0;
+}
+
+.about-text {
+    max-width: 600px;
+}
+
+.about-text p {
+    font-size: 1.05rem;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.about-dark {
+    background:
+        linear-gradient(
+            135deg,
+            #0c1113,
+            #101416
+        );
+
+    border-top: 1px solid #222b2e;
+    border-bottom: 1px solid #222b2e;
+}
+
+
+/* =====================================
+   HORROR TYPES PAGE
+   Animated Misty Woods
+   ===================================== */
+
+.types-hero {
+    min-height: 520px;
+
+    display: flex;
+    align-items: center;
+
+    background:
+        linear-gradient(
+            to right,
+            rgba(3, 7, 6, 0.97) 0%,
+            rgba(6, 11, 9, 0.8) 50%,
+            rgba(6, 11, 9, 0.5) 100%
+        ),
+        url("https://media1.tenor.com/m/J0WGa0wNFE0AAAAd/path-woods.gif");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border-bottom: 1px solid #2b3430;
+}
+
+.types-hero-content {
+    width: min(1200px, 92%);
+    margin: 0 auto;
+    padding: 90px 0;
+}
+
+.types-hero h1 {
+    margin: 15px 0 30px;
+
+    text-shadow:
+        0 3px 15px rgba(0, 0, 0, 0.8);
+}
+
+.types-intro {
+    max-width: 650px;
+
+    font-size: 1.15rem;
+    line-height: 1.8;
+
+    color: #bec5c1;
+}
+
+
+/* ---------- HORROR TYPE SECTIONS ---------- */
+
+.horror-type-section {
+    min-height: 500px;
+
+    padding:
+        100px
+        max(4%, calc((100% - 1200px) / 2));
+
+    display: grid;
+    grid-template-columns: 250px 1fr;
+
+    gap: 70px;
+
+    align-items: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #080b0c,
+            #0c1112
+        );
+
+    border-bottom: 1px solid #232b2d;
+}
+
+.type-dark {
+    background:
+        linear-gradient(
+            135deg,
+            #101517,
+            #0a0d0e
+        );
+}
+
+.horror-type-number {
+    color: #263438;
+
+    font-size: clamp(7rem, 15vw, 13rem);
+
+    font-weight: bold;
+
+    line-height: 1;
+
+    user-select: none;
+
+    transition: color 0.3s ease;
+}
+
+.horror-type-section:hover .horror-type-number {
+    color: #754040;
+}
+
+.horror-type-content {
+    max-width: 700px;
+}
+
+.horror-type-content h2 {
+    margin: 10px 0 25px;
+}
+
+.horror-type-content > p:not(.section-label) {
+    font-size: 1.05rem;
+    line-height: 1.9;
+    max-width: 650px;
+}
+
+.horror-type-content h3 {
+    margin-top: 35px;
+
+    color: #ffffff;
+
+    font-size: 0.85rem;
+
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+
+/* ---------- GAME LIST ---------- */
+
+.game-list {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0 0;
+}
+
+.game-list li {
+    color: #aab0b2;
+
+    padding: 12px 0;
+
+    border-bottom: 1px solid #252c2f;
+
+    transition:
+        color 0.25s ease,
+        padding-left 0.25s ease,
+        border-color 0.25s ease;
+}
+
+.game-list li::before {
+    content: "→";
+    color: #bd3737;
+    margin-right: 12px;
+}
+
+.game-list li:hover {
+    color: #ffffff;
+    padding-left: 8px;
+    border-color: #703232;
+}
+
+
+/* =====================================
+   EXPLORE PAGE
+   Animated Hallway
+   ===================================== */
+
+.explore-hero {
+    min-height: 520px;
+
+    display: flex;
+    align-items: center;
+
+    background:
+        linear-gradient(
+            to right,
+            rgba(4, 5, 8, 0.97) 0%,
+            rgba(7, 8, 12, 0.8) 50%,
+            rgba(7, 8, 12, 0.48) 100%
+        ),
+        url("https://i.gifer.com/embedded/download/WIZ1.gif");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border-bottom: 1px solid #292d35;
+}
+
+.explore-hero-content {
+    width: min(1200px, 92%);
+    margin: 0 auto;
+    padding: 90px 0;
+}
+
+.explore-hero h1 {
+    margin: 15px 0 30px;
+
+    text-shadow:
+        0 3px 15px rgba(0, 0, 0, 0.8);
+}
+
+.explore-intro {
+    max-width: 650px;
+
+    font-size: 1.15rem;
+    line-height: 1.8;
+
+    color: #c0c3ca;
+}
+
+
+/* ---------- GAME FINDER ---------- */
+
+.game-finder {
+    width: min(1200px, 92%);
+    margin: 0 auto;
+    padding: 100px 0;
+}
+
+.finder-heading {
+    max-width: 700px;
+    margin-bottom: 35px;
+}
+
+
+/* ---------- FILTER BUTTONS ---------- */
+
+.filter-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.filter-button {
+    background-color: #111719;
+    color: #aeb5b7;
+
+    border: 1px solid #303a3e;
+
+    padding: 12px 20px;
+
+    cursor: pointer;
+
+    font-size: 0.8rem;
+    font-weight: bold;
+
+    letter-spacing: 1px;
+    text-transform: uppercase;
+
+    transition:
+        background-color 0.25s ease,
+        color 0.25s ease,
+        border-color 0.25s ease,
+        transform 0.25s ease;
+}
+
+.filter-button:hover {
+    color: #ffffff;
+    border-color: #8a3a3a;
+    transform: translateY(-2px);
+}
+
+.active-filter {
+    background-color: #8c2222;
+    color: #ffffff;
+    border-color: #bd3a3a;
+}
+
+.filter-result {
+    color: #707a7e;
+    font-size: 0.85rem;
+    margin-bottom: 35px;
+}
+
+
+/* ---------- EXPLORE GRID ---------- */
+
+.explore-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+
+/* ---------- EXPLORE CARDS ---------- */
+
+.explore-card {
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            145deg,
+            #111719,
+            #0b0e0f
+        );
+
+    border: 1px solid #283034;
+    border-top: 3px solid #742525;
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.explore-card:hover {
+    transform: translateY(-6px);
+
+    border-color: #a23838;
+
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.45);
+}
+
+.hidden-game {
+    display: none;
+}
+
+
+/* ---------- EXPLORE GAME IMAGES ---------- */
+
+.explore-image-link {
+    display: block;
+    overflow: hidden;
+    background-color: #000000;
+}
+
+.explore-image {
+    display: block;
+
+    width: 100%;
+    height: 210px;
+
+    object-fit: cover;
+
+    filter:
+        brightness(0.72)
+        saturate(0.75);
+
+    transition:
+        transform 0.4s ease,
+        filter 0.4s ease;
+}
+
+.explore-card:hover .explore-image {
+    transform: scale(1.05);
+
+    filter:
+        brightness(0.95)
+        saturate(1);
+}
+
+
+/* ---------- EXPLORE CARD CONTENT ---------- */
+
+.explore-card-content {
+    padding: 25px;
+}
+
+.explore-card-content h3 {
+    font-size: 1.6rem;
+    margin-bottom: 12px;
+}
+
+.explore-card-content > p:last-of-type {
+    min-height: 105px;
+}
+
+
+/* =====================================
+   RESPONSIVE - TABLET
+   ===================================== */
+
+@media (max-width: 950px) {
+
+    .explore-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
 
 @media (max-width: 850px) {
 
     .navbar {
         flex-direction: column;
-
         justify-content: center;
-
         padding: 18px 0;
     }
 
     .nav-links {
         flex-wrap: wrap;
-
         justify-content: center;
-
         gap: 15px 22px;
     }
 
@@ -612,214 +1055,10 @@ footer p {
         grid-template-columns: 1fr;
     }
 
-}
-
-
-/* =====================================
-   PHONE
-   ===================================== */
-
-@media (max-width: 500px) {
-
-    .logo {
-        font-size: 0.8rem;
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
     }
-
-    .nav-links a {
-        font-size: 0.8rem;
-    }
-
-    .hero {
-        min-height: 500px;
-    }
-
-    .hero h1 {
-        letter-spacing: -3px;
-    }
-
-    .hero-description {
-        font-size: 1rem;
-    }
-
-    .content-section {
-        padding-top: 70px;
-
-        padding-bottom: 70px;
-    }
-
-    .game-image {
-        height: 190px;
-    }
-
-    .game-card-content,
-    .type-card {
-        padding: 22px;
-    }
-
-    .final-section {
-        padding: 90px 20px;
-    }
-
-}
-/* =====================================
-   HORROR TYPES PAGE
-   ===================================== */
-
-
-/* ---------- TYPES HERO ---------- */
-
-.types-hero {
-    min-height: 520px;
-
-    display: flex;
-    align-items: center;
-
-    background:
-        radial-gradient(
-            circle at 80% 40%,
-            rgba(120, 0, 0, 0.15),
-            transparent 30%
-        ),
-        linear-gradient(
-            120deg,
-            #050505,
-            #100606
-        );
-
-    border-bottom: 1px solid #301010;
-}
-
-.types-hero-content {
-    width: min(1200px, 92%);
-    margin: 0 auto;
-    padding: 90px 0;
-}
-
-.types-hero h1 {
-    margin: 15px 0 30px;
-}
-
-.types-intro {
-    max-width: 650px;
-
-    font-size: 1.15rem;
-    line-height: 1.8;
-}
-
-
-/* ---------- HORROR TYPE SECTIONS ---------- */
-
-.horror-type-section {
-    min-height: 500px;
-
-    padding: 100px max(4%, calc((100% - 1200px) / 2));
-
-    display: grid;
-    grid-template-columns: 250px 1fr;
-
-    gap: 70px;
-
-    align-items: center;
-
-    border-bottom: 1px solid #1c1c1c;
-}
-
-.type-dark {
-    background-color: #0b0b0b;
-}
-
-.horror-type-number {
-    color: #260606;
-
-    font-size: clamp(7rem, 15vw, 13rem);
-
-    font-weight: bold;
-
-    line-height: 1;
-
-    user-select: none;
-
-    transition: color 0.3s ease;
-}
-
-.horror-type-section:hover .horror-type-number {
-    color: #490909;
-}
-
-.horror-type-content {
-    max-width: 700px;
-}
-
-.horror-type-content h2 {
-    margin: 10px 0 25px;
-}
-
-.horror-type-content > p:not(.section-label) {
-    font-size: 1.05rem;
-
-    line-height: 1.9;
-
-    max-width: 650px;
-}
-
-.horror-type-content h3 {
-    margin-top: 35px;
-
-    color: #ffffff;
-
-    font-size: 0.85rem;
-
-    letter-spacing: 2px;
-
-    text-transform: uppercase;
-}
-
-
-/* ---------- GAME LIST ---------- */
-
-.game-list {
-    list-style: none;
-
-    padding: 0;
-
-    margin: 20px 0 0;
-}
-
-.game-list li {
-    color: #aaaaaa;
-
-    padding: 12px 0;
-
-    border-bottom: 1px solid #222222;
-
-    transition:
-        color 0.25s ease,
-        padding-left 0.25s ease,
-        border-color 0.25s ease;
-}
-
-.game-list li::before {
-    content: "→";
-
-    color: #860000;
-
-    margin-right: 12px;
-}
-
-.game-list li:hover {
-    color: #ffffff;
-
-    padding-left: 8px;
-
-    border-color: #500000;
-}
-
-
-/* =====================================
-   HORROR TYPES RESPONSIVE
-   ===================================== */
-
-@media (max-width: 850px) {
 
     .horror-type-section {
         grid-template-columns: 1fr;
@@ -839,259 +1078,9 @@ footer p {
 }
 
 
-@media (max-width: 500px) {
-
-    .types-hero {
-        min-height: 430px;
-    }
-
-    .types-hero-content {
-        padding: 70px 0;
-    }
-
-    .horror-type-section {
-        padding-top: 60px;
-        padding-bottom: 60px;
-    }
-
-}
 /* =====================================
-   EXPLORE GAMES PAGE
+   RESPONSIVE - SMALL TABLET
    ===================================== */
-
-
-/* ---------- EXPLORE HERO ---------- */
-
-.explore-hero {
-    min-height: 520px;
-
-    display: flex;
-    align-items: center;
-
-    background:
-        radial-gradient(
-            circle at 80% 40%,
-            rgba(120, 0, 0, 0.15),
-            transparent 30%
-        ),
-        linear-gradient(
-            120deg,
-            #050505,
-            #100606
-        );
-
-    border-bottom: 1px solid #301010;
-}
-
-.explore-hero-content {
-    width: min(1200px, 92%);
-
-    margin: 0 auto;
-
-    padding: 90px 0;
-}
-
-.explore-hero h1 {
-    margin: 15px 0 30px;
-}
-
-.explore-intro {
-    max-width: 650px;
-
-    font-size: 1.15rem;
-
-    line-height: 1.8;
-}
-
-
-/* ---------- GAME FINDER ---------- */
-
-.game-finder {
-    width: min(1200px, 92%);
-
-    margin: 0 auto;
-
-    padding: 100px 0;
-}
-
-.finder-heading {
-    max-width: 700px;
-
-    margin-bottom: 35px;
-}
-
-
-/* ---------- FILTER BUTTONS ---------- */
-
-.filter-buttons {
-    display: flex;
-
-    flex-wrap: wrap;
-
-    gap: 10px;
-
-    margin-bottom: 25px;
-}
-
-.filter-button {
-    background-color: #101010;
-
-    color: #aaaaaa;
-
-    border: 1px solid #303030;
-
-    padding: 12px 20px;
-
-    cursor: pointer;
-
-    font-size: 0.8rem;
-
-    font-weight: bold;
-
-    letter-spacing: 1px;
-
-    text-transform: uppercase;
-
-    transition:
-        background-color 0.25s ease,
-        color 0.25s ease,
-        border-color 0.25s ease,
-        transform 0.25s ease;
-}
-
-.filter-button:hover {
-    color: #ffffff;
-
-    border-color: #720000;
-
-    transform: translateY(-2px);
-}
-
-.active-filter {
-    background-color: #860000;
-
-    color: #ffffff;
-
-    border-color: #b00000;
-}
-
-.filter-result {
-    color: #666666;
-
-    font-size: 0.85rem;
-
-    margin-bottom: 35px;
-}
-
-
-/* ---------- EXPLORE GRID ---------- */
-
-.explore-grid {
-    display: grid;
-
-    grid-template-columns: repeat(3, 1fr);
-
-    gap: 25px;
-}
-
-
-/* ---------- EXPLORE CARD ---------- */
-
-.explore-card {
-    overflow: hidden;
-
-    background-color: #101010;
-
-    border: 1px solid #242424;
-
-    border-top: 3px solid #650000;
-
-    transition:
-        transform 0.3s ease,
-        border-color 0.3s ease,
-        opacity 0.3s ease;
-}
-
-.explore-card:hover {
-    transform: translateY(-6px);
-
-    border-color: #900000;
-}
-
-
-/* ---------- FILTERED / HIDDEN GAME ---------- */
-
-.hidden-game {
-    display: none;
-}
-
-
-/* ---------- GAME IMAGE ---------- */
-
-.explore-image-link {
-    display: block;
-
-    overflow: hidden;
-
-    background-color: #000000;
-}
-
-.explore-image {
-    display: block;
-
-    width: 100%;
-
-    height: 210px;
-
-    object-fit: cover;
-
-    filter:
-        brightness(0.72)
-        saturate(0.8);
-
-    transition:
-        transform 0.4s ease,
-        filter 0.4s ease;
-}
-
-.explore-card:hover .explore-image {
-    transform: scale(1.05);
-
-    filter:
-        brightness(0.95)
-        saturate(1);
-}
-
-
-/* ---------- CARD CONTENT ---------- */
-
-.explore-card-content {
-    padding: 25px;
-}
-
-.explore-card-content h3 {
-    font-size: 1.6rem;
-
-    margin-bottom: 12px;
-}
-
-.explore-card-content > p:last-of-type {
-    min-height: 105px;
-}
-
-
-/* =====================================
-   EXPLORE RESPONSIVE
-   ===================================== */
-
-@media (max-width: 950px) {
-
-    .explore-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-}
-
 
 @media (max-width: 650px) {
 
@@ -1114,19 +1103,95 @@ footer p {
 }
 
 
+/* =====================================
+   RESPONSIVE - PHONE
+   ===================================== */
+
 @media (max-width: 500px) {
 
+    .logo {
+        font-size: 0.8rem;
+    }
+
+    .nav-links a {
+        font-size: 0.8rem;
+    }
+
+    h1 {
+        letter-spacing: -3px;
+    }
+
+    .hero {
+        min-height: 500px;
+    }
+
+    .hero-description {
+        font-size: 1rem;
+    }
+
+    .content-section {
+        padding-top: 70px;
+        padding-bottom: 70px;
+    }
+
+    .game-image {
+        height: 190px;
+    }
+
+    .game-card-content,
+    .type-card {
+        padding: 22px;
+    }
+
+    .final-section {
+        padding: 90px 20px;
+    }
+
+    .about-hero,
+    .types-hero,
     .explore-hero {
         min-height: 430px;
     }
 
+    .about-hero-content,
+    .types-hero-content,
     .explore-hero-content {
         padding: 70px 0;
+    }
+
+    .about-section {
+        padding-top: 70px;
+        padding-bottom: 70px;
+    }
+
+    .horror-type-section {
+        padding-top: 60px;
+        padding-bottom: 60px;
     }
 
     .game-finder {
         padding-top: 70px;
         padding-bottom: 70px;
+    }
+
+}
+
+
+/* =====================================
+   ACCESSIBILITY
+   REDUCED MOTION
+   ===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
     }
 
 }
