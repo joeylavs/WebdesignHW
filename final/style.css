@@ -661,3 +661,197 @@ footer p {
     }
 
 }
+/* =====================================
+   HORROR TYPES PAGE
+   ===================================== */
+
+
+/* ---------- TYPES HERO ---------- */
+
+.types-hero {
+    min-height: 520px;
+
+    display: flex;
+    align-items: center;
+
+    background:
+        radial-gradient(
+            circle at 80% 40%,
+            rgba(120, 0, 0, 0.15),
+            transparent 30%
+        ),
+        linear-gradient(
+            120deg,
+            #050505,
+            #100606
+        );
+
+    border-bottom: 1px solid #301010;
+}
+
+.types-hero-content {
+    width: min(1200px, 92%);
+    margin: 0 auto;
+    padding: 90px 0;
+}
+
+.types-hero h1 {
+    margin: 15px 0 30px;
+}
+
+.types-intro {
+    max-width: 650px;
+
+    font-size: 1.15rem;
+    line-height: 1.8;
+}
+
+
+/* ---------- HORROR TYPE SECTIONS ---------- */
+
+.horror-type-section {
+    min-height: 500px;
+
+    padding: 100px max(4%, calc((100% - 1200px) / 2));
+
+    display: grid;
+    grid-template-columns: 250px 1fr;
+
+    gap: 70px;
+
+    align-items: center;
+
+    border-bottom: 1px solid #1c1c1c;
+}
+
+.type-dark {
+    background-color: #0b0b0b;
+}
+
+.horror-type-number {
+    color: #260606;
+
+    font-size: clamp(7rem, 15vw, 13rem);
+
+    font-weight: bold;
+
+    line-height: 1;
+
+    user-select: none;
+
+    transition: color 0.3s ease;
+}
+
+.horror-type-section:hover .horror-type-number {
+    color: #490909;
+}
+
+.horror-type-content {
+    max-width: 700px;
+}
+
+.horror-type-content h2 {
+    margin: 10px 0 25px;
+}
+
+.horror-type-content > p:not(.section-label) {
+    font-size: 1.05rem;
+
+    line-height: 1.9;
+
+    max-width: 650px;
+}
+
+.horror-type-content h3 {
+    margin-top: 35px;
+
+    color: #ffffff;
+
+    font-size: 0.85rem;
+
+    letter-spacing: 2px;
+
+    text-transform: uppercase;
+}
+
+
+/* ---------- GAME LIST ---------- */
+
+.game-list {
+    list-style: none;
+
+    padding: 0;
+
+    margin: 20px 0 0;
+}
+
+.game-list li {
+    color: #aaaaaa;
+
+    padding: 12px 0;
+
+    border-bottom: 1px solid #222222;
+
+    transition:
+        color 0.25s ease,
+        padding-left 0.25s ease,
+        border-color 0.25s ease;
+}
+
+.game-list li::before {
+    content: "→";
+
+    color: #860000;
+
+    margin-right: 12px;
+}
+
+.game-list li:hover {
+    color: #ffffff;
+
+    padding-left: 8px;
+
+    border-color: #500000;
+}
+
+
+/* =====================================
+   HORROR TYPES RESPONSIVE
+   ===================================== */
+
+@media (max-width: 850px) {
+
+    .horror-type-section {
+        grid-template-columns: 1fr;
+
+        gap: 20px;
+
+        min-height: auto;
+
+        padding-top: 75px;
+        padding-bottom: 75px;
+    }
+
+    .horror-type-number {
+        font-size: 5rem;
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    .types-hero {
+        min-height: 430px;
+    }
+
+    .types-hero-content {
+        padding: 70px 0;
+    }
+
+    .horror-type-section {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+
+}
